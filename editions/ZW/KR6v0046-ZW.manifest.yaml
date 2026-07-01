@@ -1,0 +1,56 @@
+canonical_identifier: bkk:krp/KR6v0046/ZW/v1
+canonical_location: https://kanripo.org/bkk/KR6v0046/ZW/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 六道輪迴圖偈頌
+  identifiers:
+    krp: KR6v0046
+    cbeta: ZW04n0035
+    cbeta_old_id: ZW04n0035
+    authorityid: CA0008426
+    json_key: ZW0035
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW04/ZW04n0035.xml
+    old_id: ZW04n0035
+  edition:
+    short: ZW
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0046_001-ZW.yaml, hash: 'sha256:615c0d77e70e394145bc5f46ce5c0b4c34368237aab65874a3359307d73d1e08'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0046_001-ZW.markers.yaml, hash: 'sha256:cc66dfa912eb0a525e41963561d0190856841b93ed28d4fd1559fbfba901fded'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0046_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 142
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0046_ZW_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0046_ZW_001-mulu-2
+    span:
+    - body
+    - 69
+    - 69
+  label: 錄文
+  type: mulu
+  level: 1
+hash: sha256:e4b2e98e09db0298a8037cecef41b8b97f1d8a92596c94fa1d014d12c3fd70f0
