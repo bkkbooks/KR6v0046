@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 六道輪迴圖偈頌整理者陳明光題解六道輪迴圖偈頌中國人所撰佛教偈頌作者不詳由南宋僧人趙智鳳主持建造鐫刻於大足寶頂山大佛灣南崖中部的六道輪迴圖中錄文汝常求出離於佛教勤修降伏生死軍如象摧草舍三界輪中萬種身自從貪愛業沉淪君看輪外恒沙佛儘是輪中舊日人於此法律中常為不放逸能竭煩惱海當盡苦邊際錄文完
-  hash: sha256:4eeacecbf2347f3dcd4b2e027564aa2f6b3657e66e1935297eac345797c6c825
+  text: 六道輪回圖偈頌整理者陳明光題解六道輪回圖偈頌中國人所撰佛教偈頌作者不詳由南宋僧人趙智鳳主持建造鐫刻於大足寶頂山大佛灣南崖中部的六道輪回圖中録文汝常求出離於佛教勤修降伏生死軍如象摧草舍三界輪中萬種身自從貪愛業沉淪君看輪外恆沙佛儘是輪中舊日人於此法律中常為不放逸能竭煩惱海當盡苦邊際録文完
+  hash: sha256:a10d5b94855115cc08540af2ae8be5ec0e71eeca99bf6ddd5683183eeacfcdc6
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0046_ZW_001-juan-start, juan_n: '001'}
   - {type: 其他, offset: 0, content: 題解, id: KR6v0046_ZW_001-mulu-1, level: '1'}
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/ZW/ZW04/ZW04n0035.xml
     old_id: ZW04n0035
-hash: sha256:615c0d77e70e394145bc5f46ce5c0b4c34368237aab65874a3359307d73d1e08
+hash: sha256:ba92817a4c09248e8563cd0c4fd12ac6b48d05798f74e17b03d9d824f1b6f3db
